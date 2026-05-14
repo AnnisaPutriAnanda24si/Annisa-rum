@@ -37,8 +37,8 @@ class LoginActivity : AppCompatActivity() {
             if(username.isEmpty() || password.isEmpty()){
                 Toast.makeText(this, "Email atau Password Tidak Boleh Kosong!", Toast.LENGTH_SHORT).show()
             }else if(password == username){
-                if (username == savedUsername && password == savedPassword)
-                {
+//                if (username == savedUsername && password == savedPassword)
+//                {
                     // Simpan status login ke SharedPreferences
                     val editor = sharedPref.edit()
                     editor.putBoolean("isLogin", true)
@@ -48,9 +48,9 @@ class LoginActivity : AppCompatActivity() {
                     val intent = Intent(this, BaseActivity::class.java)
                     startActivity(intent)
                     finish()
-                }else{
-                    Toast.makeText(this, "Username atau Passowrd belum terdaftar, silahkan kembali ke Register", Toast.LENGTH_SHORT).show()
-                }
+//                }else{
+//                    Toast.makeText(this, "Username atau Passowrd belum terdaftar, silahkan kembali ke Register", Toast.LENGTH_SHORT).show()
+//                }
             }else{
                 Toast.makeText(this, "Password atau Email Salah!", Toast.LENGTH_SHORT).show()
             }

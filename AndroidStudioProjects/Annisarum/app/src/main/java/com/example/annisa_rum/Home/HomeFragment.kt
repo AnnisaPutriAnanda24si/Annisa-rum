@@ -88,7 +88,7 @@ class HomeFragment : Fragment() {
                     dialog.dismiss()
 
                     // Pindah ke LoginActivity dan tutup Activity Utama
-                    val intent = Intent(requireContext(), RegisterActivity::class.java)
+                    val intent = Intent(requireContext(), SplashScreenActivity::class.java)
                     startActivity(intent)
                     requireActivity().finish()
                 }
