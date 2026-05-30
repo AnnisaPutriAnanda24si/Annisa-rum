@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light_gray"
+    tools:context=".SearchActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary_dark"
+        android:elevation="4dp"
+        app:title="Halaman Search"
+        app:titleTextColor="@color/white"
+        app:navigationIcon="@android:drawable/ic_menu_revert"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="20dp"
+        app:boxBackgroundColor="@color/card_white"
+        app:boxCornerRadiusBottomEnd="30dp"
+        app:boxCornerRadiusBottomStart="30dp"
+        app:boxCornerRadiusTopEnd="30dp"
+        app:boxCornerRadiusTopStart="30dp"
+        app:boxStrokeWidth="1dp"
+        app:helperTextEnabled="true"
+        app:hintEnabled="true"
+        app:layout_constraintEnd_toStartOf="@+id/btnSearch"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
+        app:startIconDrawable="@android:drawable/ic_menu_search"
+        app:startIconTint="@color/text_primary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="What you need to search?"
+            android:inputType="text"
+            android:paddingVertical="12dp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/input_text_hint"
+            android:textSize="15sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSearch"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="20dp"
+        android:text="Search"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        app:backgroundTint="@color/primary_dark"
+        app:cornerRadius="30dp"
+        app:layout_constraintBottom_toBottomOf="@+id/textInputLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textInputLayout" />
+
+    <HorizontalScrollView
+        android:id="@+id/scrollChipCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="20dp"
+            app:singleLine="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTerbaru"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lahan"
+                android:textColor="@color/white"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:chipBackgroundColor="@color/primary_dark"
+                app:chipStrokeColor="@color/primary_green"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPenting"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tanah"
+                android:textColor="@color/white"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:chipBackgroundColor="@color/primary_dark"
+                app:chipStrokeColor="@color/primary_green"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipBelumDibaca"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Persil"
+                android:textColor="@color/white"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:chipBackgroundColor="@color/primary_dark"
+                app:chipStrokeColor="@color/primary_green"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSalad"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BinaDesa"
+                android:textColor="@color/white"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:chipBackgroundColor="@color/primary_dark"
+                app:chipStrokeColor="@color/primary_green"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipDrinks"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pembangunan Perumahan"
+                android:textColor="@color/white"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:backgroundTint="@color/primary_dark"
+                app:chipBackgroundColor="@color/primary_dark"
+                app:chipStrokeColor="@color/primary_green"
+                app:chipStrokeWidth="1dp" />
+
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/scrollChipCategory">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <androidx.gridlayout.widget.GridLayout
+                android:id="@+id/gridLayoutMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                app:alignmentMode="alignMargins"
+                app:columnCount="3">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMenu1"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="95dp"
+                    android:layout_margin="6dp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="2dp"
+                    android:text="Cek Status Tanah"
+                    android:textAlignment="center"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    app:backgroundTint="@color/card_white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/land"
+                    app:iconGravity="top"
+                    app:iconPadding="4dp"
+                    app:iconSize="50dp"
+                    app:iconTint="@color/primary_green"
+                    app:layout_columnWeight="1"
+                    app:strokeColor="@color/bg_light_gray"
+                    app:strokeWidth="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMenu2"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="95dp"
+                    android:layout_margin="6dp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="2dp"
+                    android:text="Pengajuan Surat"
+                    android:textAlignment="center"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    app:backgroundTint="@color/card_white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/land"
+                    app:iconGravity="top"
+                    app:iconPadding="4dp"
+                    app:iconSize="50dp"
+                    app:iconTint="@color/primary_green"
+                    app:layout_columnWeight="1"
+                    app:strokeColor="@color/bg_light_gray"
+                    app:strokeWidth="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMenu3"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="95dp"
+                    android:layout_margin="6dp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="2dp"
+                    android:text="RT/RW"
+                    android:textAlignment="center"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    app:backgroundTint="@color/card_white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/land"
+                    app:iconGravity="top"
+                    app:iconPadding="4dp"
+                    app:iconSize="50dp"
+                    app:iconTint="@color/primary_green"
+                    app:layout_columnWeight="1"
+                    app:strokeColor="@color/bg_light_gray"
+                    app:strokeWidth="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMenu4"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="95dp"
+                    android:layout_margin="6dp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="2dp"
+                    android:text="Detail Tanah"
+                    android:textAlignment="center"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    app:backgroundTint="@color/card_white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/land"
+                    app:iconGravity="top"
+                    app:iconPadding="4dp"
+                    app:iconSize="50dp"
+                    app:iconTint="@color/primary_green"
+                    app:layout_columnWeight="1"
+                    app:strokeColor="@color/bg_light_gray"
+                    app:strokeWidth="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMenu5"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="95dp"
+                    android:layout_margin="6dp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="2dp"
+                    android:text="Pengaduan"
+                    android:textAlignment="center"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    app:backgroundTint="@color/card_white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/land"
+                    app:iconGravity="top"
+                    app:iconPadding="4dp"
+                    app:iconSize="50dp"
+                    app:iconTint="@color/primary_green"
+                    app:layout_columnWeight="1"
+                    app:strokeColor="@color/bg_light_gray"
+                    app:strokeWidth="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMenu6"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="95dp"
+                    android:layout_margin="6dp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="2dp"
+                    android:text="Ajukan Saran"
+                    android:textAlignment="center"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    app:backgroundTint="@color/card_white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/land"
+                    app:iconGravity="top"
+                    app:iconPadding="4dp"
+                    app:iconSize="50dp"
+                    app:iconTint="@color/primary_green"
+                    app:layout_columnWeight="1"
+                    app:strokeColor="@color/bg_light_gray"
+                    app:strokeWidth="1dp" />
+
+            </androidx.gridlayout.widget.GridLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

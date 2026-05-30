@@ -8,6 +8,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
 import com.example.annisa_rum.About.AboutFragment
 import com.example.annisa_rum.Profile.ProfileFragment
+import com.example.annisa_rum.Setting.SettingFragment
 import com.example.annisa_rum.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -46,6 +47,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.nav_profile -> {
                     replaceFragment(ProfileFragment())
+                    true
+                }
+                R.id.nav_setting -> {
+                    replaceFragment(SettingFragment())
                     true
                 }
                 else -> false

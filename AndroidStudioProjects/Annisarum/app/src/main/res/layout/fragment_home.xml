@@ -11,7 +11,7 @@
             android:id="@+id/topBackground"
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:background="@color/primary_dark"
+            android:background="@drawable/bg_header_wave"
             app:layout_constraintHeight_percent="0.35"
             app:layout_constraintTop_toTopOf="parent" />
 
@@ -98,6 +98,28 @@
                             android:text="Halaman Register"
                             android:textAllCaps="false"
                             android:textColor="@color/text_primary" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnSearch"
+                            android:layout_width="match_parent"
+                            android:layout_height="56dp"
+                            android:layout_marginBottom="12dp"
+                            android:background="@drawable/bg_input"
+                            android:backgroundTint="@color/primary_dark"
+                            android:text="Halaman Search"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnTab"
+                            android:layout_width="match_parent"
+                            android:layout_height="56dp"
+                            android:layout_marginBottom="12dp"
+                            android:background="@drawable/bg_input"
+                            android:backgroundTint="@color/primary_dark"
+                            android:text="Halaman Tab"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white" />
 
                         <androidx.appcompat.widget.AppCompatButton
                             android:id="@+id/btnWebView"

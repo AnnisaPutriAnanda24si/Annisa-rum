@@ -8,6 +8,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
+import com.example.annisa_rum.Home.TabLayout.TabLayoutActivity
 import com.example.annisa_rum.databinding.FragmentHomeBinding
 import com.example.annisa_rum.Home.hitung_rumus.SecondActivity
 import com.example.annisa_rum.Home.loginapp.ProfileActivity
@@ -71,6 +72,17 @@ class HomeFragment : Fragment() {
         binding.btnWebView.setOnClickListener {
             val intent = Intent(requireContext(), WebViewActivity::class.java)
             intent.putExtra("kirim_judul", "Bina Desa")
+            startActivity(intent)
+        }
+
+        binding.btnSearch.setOnClickListener {
+            // Membuka Halaman Search (E-Commerce Kuliner)
+            val intent = Intent(requireContext(), SearchActivity::class.java)
+            startActivity(intent)
+        }
+
+        binding.btnTab.setOnClickListener {
+            val intent = Intent(requireContext(), TabLayoutActivity::class.java)
             startActivity(intent)
         }
 
